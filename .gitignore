@@ -1,0 +1,37 @@
+# Java & Spring Boot
+/build/
+/.gradle/
+/.idea/
+*.iml
+*.class
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Test & Reports
+/test-results/
+/reports/
+
+# Environment files
+.env
+
+# Misc
+*.orig
+*.rej
+
+# Ignore local configuration
+application-local.properties
+
